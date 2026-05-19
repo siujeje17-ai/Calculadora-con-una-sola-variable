@@ -69,6 +69,8 @@ elif(simbolo=="7"):
     x = int(input("Introduce el primer numero: "))
     x %= int(input("Introduce el segundo numero: "))
     print("El resultado del modulo o resto es: ", x)
+else:
+    print("No has elegido ninguna opcion!")
 
 
 
